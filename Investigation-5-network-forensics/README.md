@@ -150,7 +150,7 @@ These are **lab indicators**, not verified threat intelligence. Each should be v
 
 **Hypothesis:** An external host authenticated to the internal mail server as an internal user, sent a phishing email with a macro-enabled spreadsheet to another internal user, and the spreadsheet's macro then downloaded and launched `client.exe` on the victim.
 
-- **Evidence supporting it:** The `AUTH LOGIN` success (frame 2909 area), the `sheet.ods` attachment that contains a macro, and the HTTP GET for `client.exe` (frame 2962) are all present in the capture. The POP3 guessing before the email shows a pattern of credential attacks.
+- **Evidence supporting it:** The `AUTH LOGIN` success (frame 2909), the `sheet.ods` attachment that contains a macro, and the HTTP GET for `client.exe` (frame 2962) are all present in the capture. The POP3 guessing before the email shows a pattern of credential attacks.
 - **Evidence against / alternatives:** The capture does not show whether the recipient opened the attachment, whether the macro executed, whether the HTTP response delivered the file, or whether the file ran. The POP3 activity could be unrelated or lab-generated.
 - **Unknowns:** Whether the victim opened the attachment, whether the macro ran, how the SMTP credentials were obtained, and what `client.exe` did after execution. The PCAP does not contain endpoint logs.
 - **Confidence:** Medium that the captured sequence is suspicious; low that the full endpoint attack chain succeeded, because the PCAP cannot establish execution.
@@ -162,7 +162,7 @@ These are **lab indicators**, not verified threat intelligence. Each should be v
 | Tactic / technique | ID | Evidence from this case | Confidence / caveat |
 |---|---|---|---|
 | Initial Access: Phishing: Spearphishing Attachment | T1566.001 | Email with a macro-enabled `sheet.ods` attachment (frames 2909, 2921) | Medium. The attachment's contents were verified, but the recipient's interaction is not in the PCAP. |
-| Initial Accesse: Valid Accounts | T1078 | Successful `AUTH LOGIN` as an internal account (frame 2909 area) | Medium. The credential source is unknown. |
+| Initial Accesse: Valid Accounts | T1078 | Successful `AUTH LOGIN` as an internal account (frame 2909) | Medium. The credential source is unknown. |
 | Execution: Command and Scripting Interpreter: Visual Basic | T1059.005 | Macro `evil` runs shell commands (decoded file) | Medium. Execution is inferred from the macro contents and the follow-on download. |
 | Execution: User Execution: Malicious File | T1204.002 | A user is needed to open the attachment | Low. Not directly observed. |
 | Credential Access: Brute Force: Password Guessing | T1110.001 | 210 POP3 frames with rejected `PASS` attempts | High for the activity. Results were all failures. |
