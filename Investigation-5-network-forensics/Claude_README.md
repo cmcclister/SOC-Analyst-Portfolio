@@ -6,8 +6,6 @@
 > **Date analyzed:** 2026-12-16
 > **Analyst:** cmcclister
 
----
-
 ## Scope and methodology
 
 The scenario describes a full-scale intrusion captured in a single PCAP. The goal was to identify how the attacker gained access, reconstruct the sequence of activity, and determine the final impact. The analysis covers only the evidence in `traffic.pcapng` (4.1 MB, MD5 `0d0027855661b4eb8a9d3c52eec370c7`, to be verified locally). Indicators are lab-only and are not confirmed malicious outside this exercise.
