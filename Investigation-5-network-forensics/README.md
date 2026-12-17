@@ -138,7 +138,7 @@ These are **lab indicators**, not verified threat intelligence. Each should be v
 
 | Type | Indicator | Context / evidence | Confidence | Handling |
 |---|---|---|---|---|
-| Domain | `update-mar[.]libreoffice[.]org` | DNS A query and retransmission; frames 2940–2941 | Highd | Lab-only; a query does not establish maliciousness. |
+| Domain | `update-mar[.]libreoffice[.]org` | DNS A query and retransmission; frames 2940–2941 | High | Lab-only; a query does not establish maliciousness. |
 | Domain | `gimli[.]documentfoundation[.]org` | CNAME in DNS response; frame 2942 | High | Lab-only; validate before any operational use. |
 | IP address | `10.13.44[.]REDACTED` | Hosts `client.exe`, sent the authenticated SMTP session and POP3 attempts | Medium | Lab-only; validate before use. |
 | URI | `/client.exe` | HTTP GET from the internal host; frame 2962 | High | Lab-only; delivery and execution not established. |
