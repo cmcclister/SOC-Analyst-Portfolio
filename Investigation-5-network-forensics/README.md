@@ -1,6 +1,5 @@
-# Network Forensics Case — TryHackMe: Pressed
-
-> **Investigation:** #5 — Network Forensics Case  
+# Investigation #5 — "Network Forensics Case"
+ 
 > **Environment:** TryHackMe room: [Pressed](https://tryhackme.com/room/pressedroom)  
 > **Status:** Completed  
 > **Date analyzed:** 2026-12-16  
