@@ -4,6 +4,7 @@
 > **Status:** Completed  
 > **Date analyzed:** 2026-12-16  
 > **Analyst:** cmcclister
+> **Classification:** Malicious (lab scenario)
 
 ---
 
