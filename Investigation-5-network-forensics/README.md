@@ -172,7 +172,7 @@ These are **lab indicators**, not verified threat intelligence. Each should be v
 | Execution: User Execution: Malicious File | T1204.002 | A user is needed to open the attachment | Low. Not directly observed. |
 | Command and Control: Ingress Tool Transfer | T1105 | `GET /client.exe` via curl (frame 2962) | High for the transfer. |
 | Credential Access: Brute Force: Password Guessing | T1110.001 | 210 POP3 frames with rejected `PASS` attempts | High for the activity. Results were all failures. |
-| Initial Access / Persistence: Valid Accounts | T1078 | Successful `AUTH LOGIN` as an internal account (frame 2909 area) | Medium. The credential source is unknown. |
+| Initial Accesse: Valid Accounts | T1078 | Successful `AUTH LOGIN` as an internal account (frame 2909 area) | Medium. The credential source is unknown. |
 | Discovery: Network Service Discovery | T1046 | SYN-ACK responses from the internal host on several ports | Low. The scanning source is not confirmed. |
 
 ---
