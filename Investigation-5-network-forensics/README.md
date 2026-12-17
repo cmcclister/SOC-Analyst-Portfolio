@@ -87,7 +87,7 @@ The internal host requested an executable from the external host using curl. The
 
 | Time (UTC) | Source → destination | Evidence | Assessment |
 |---|---|---|---|
-| 02:05:41–02:05:44 | `10.13.44.[REDACTED]` → `10.10.86.[REDACTED]` | 210 | Repeated `USER` and `PASS` attempts against two internal accounts. Every attempt returned `-ERR Invalid user name or password`. No successful login was observed. |
+| 02:05:41–02:05:44 | `10.13.44.[REDACTED]` → `10.10.86.[REDACTED]` | 210 frames | Repeated `USER` and `PASS` attempts against two internal accounts. Every attempt returned `-ERR Invalid user name or password`. No successful login was observed. |
 
 ---
 
