@@ -35,12 +35,6 @@ These observations support a suspicious email-and-download sequence. The PCAP al
 
 **Confidence and caveats:** Packet-level observations are tied to the supplied capture and frame numbers below. It does not show whether the macro executed, whether `client.exe` ran, or who sent the email. Those points are inferences, not direct observations. IP addresses are redacted in the source material, limiting correlation. Capture timestamps are reported in UTC; the original time source and any clock skew have not been independently verified.
 
-| Protocol | Observed use | Key frames | Summary |
-|---|---|---|---|
-| SMTP | Authenticated mail session and attachment delivery | 1912, 2882, 2909, 2921 | Successful `AUTH LOGIN` as an internal account, then an email with `sheet.ods` attached |
-| POP3 | Password guessing | 210 frames | Repeated `PASS` attempts against two accounts, all rejected |
-| HTTP | File download | 2962 | `GET /client.exe` with `User-Agent: curl/8.9.1` |
-
 ---
 
 ## Source and destination summary
