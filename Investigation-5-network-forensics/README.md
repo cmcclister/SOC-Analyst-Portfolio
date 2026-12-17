@@ -121,7 +121,7 @@ The message contains a spreadsheet attachment. I extracted the base64 attachment
 | Time (UTC) | Event | Evidence | Confidence |
 |---|---|---|---|
 | 02:04:59 | SMTP greeting observed. | Frame 1912 | High for the greeting; authentication outcome not established by this frame alone. |
-| 02:05:41–02:05:44 | Burst of POP3 credential attempts reported; screenshot shows server rejection responses. | 210 displayed frames; verify exact frame range | Medium pending verification of the complete exchange. |
+| 02:05:41–02:05:44 | Burst of POP3 credential attempts reported; screenshot shows server rejection responses. | 210 displayed frames | Medium pending verification of the complete exchange. |
 | 02:06:10 | SMTP greeting observed again. | Frame 2882 | High for the greeting. |
 | 02:06:12 | SMTP message with `sheet.ods` attachment is reassembled. | Frames 2909 and 2921 | High for message and attachment presence. |
 | 02:06:12 | PTR query and response observed. | Frames 2923–2924 | High. |
