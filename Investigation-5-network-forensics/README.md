@@ -168,12 +168,12 @@ These are **lab indicators**, not verified threat intelligence. Each should be v
 | Tactic / technique | ID | Evidence from this case | Confidence / caveat |
 |---|---|---|---|
 | Initial Access: Phishing: Spearphishing Attachment | T1566.001 | Email with a macro-enabled `sheet.ods` attachment (frames 2909, 2921) | Medium. The attachment's contents were verified, but the recipient's interaction is not in the PCAP. |
-| Execution: Visual Basic | T1059.005 | Macro `evil` runs shell commands (decoded file) | Medium. Execution is inferred from the macro contents and the follow-on download. |
-| Execution: User Execution: Malicious File | T1204.002 | A user is needed to open the attachment | Low. Not directly observed. |
-| Command and Control: Ingress Tool Transfer | T1105 | `GET /client.exe` via curl (frame 2962) | High for the transfer. |
-| Credential Access: Brute Force: Password Guessing | T1110.001 | 210 POP3 frames with rejected `PASS` attempts | High for the activity. Results were all failures. |
 | Initial Accesse: Valid Accounts | T1078 | Successful `AUTH LOGIN` as an internal account (frame 2909 area) | Medium. The credential source is unknown. |
+| Execution: Command and Scripting Interpreter: Visual Basic | T1059.005 | Macro `evil` runs shell commands (decoded file) | Medium. Execution is inferred from the macro contents and the follow-on download. |
+| Execution: User Execution: Malicious File | T1204.002 | A user is needed to open the attachment | Low. Not directly observed. |
+| Credential Access: Brute Force: Password Guessing | T1110.001 | 210 POP3 frames with rejected `PASS` attempts | High for the activity. Results were all failures. |
 | Discovery: Network Service Discovery | T1046 | SYN-ACK responses from the internal host on several ports | Low. The scanning source is not confirmed. |
+| Command and Control: Ingress Tool Transfer | T1105 | `GET /client.exe` via curl (frame 2962) | High for the transfer. |
 
 ---
 
