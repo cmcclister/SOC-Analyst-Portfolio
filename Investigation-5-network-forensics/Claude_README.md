@@ -1,10 +1,12 @@
-# Network Forensics Case — TryHackMe
+# Network Forensics Case — TryHackMe: Pressed
 
-> **Purpose:** Investigation #5 — "Network Forensics Case"
-> **Environment:** TryHackMe room [Pressed](https://tryhackme.com/room/pressedroom)
-> **Status:** Completed
-> **Date analyzed:** 2026-12-16
+> **Investigation:** #5 — Network Forensics Case  
+> **Environment:** TryHackMe room: [Pressed](https://tryhackme.com/room/pressedroom)  
+> **Status:** Completed  
+> **Date analyzed:** 2026-12-16  
 > **Analyst:** cmcclister
+
+---
 
 ## Scope and methodology
 
