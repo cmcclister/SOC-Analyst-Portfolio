@@ -79,7 +79,7 @@ A tshark query filtering for SYN-ACK responses from `10.10.86.[REDACTED]` return
 |---|---|---|---|---|
 | 02:06:42 | `10.10.86.[REDACTED]` → `10.13.44.[REDACTED]` | `GET /client.exe HTTP/1.1` | Frame 2962 | The request uses `curl/8.9.1`. The request alone does not confirm successful delivery or execution. |
 
-The internal host requested an executable from the external host using curl. The macro contents (see SMTP) contain the matching command, which suggests the download was caused by the macro, but the PCAP does not show the macro running.
+The internal host requested an executable from the external host using `curl`. The macro contents (see SMTP) contain the matching command, which suggests the download was caused by the macro, but the PCAP does not show the macro running.
 
 ---
 
