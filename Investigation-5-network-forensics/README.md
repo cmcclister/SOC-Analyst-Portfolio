@@ -209,11 +209,7 @@ For a real environment, coordinate any response with the incident-response proce
 - **PCAP file:** `traffic.pcapng`
 - **Reported file size:** Approximately 4.1 MB
 - **Reported hash:** `0d0027855661b4eb8a9d3c52eec370c7` — MD5 algorithm.
-- **Useful filters:**
-  - `tshark -r traffic.pcapng -Y "pop" ` (POP3 traffic)
-  - `tshark -r traffic.pcapng -Y "dns"` (DNS traffic)
-  - `tshark -r traffic.pcapng -Y "http"` (HTTP requests)
-  - `tshark -r traffic.pcapng -Y "ip.src == 10.10.86.[REDACTED] && tcp.flags.syn==1 && tcp.flags.ack==1" -T fields -e tcp.srcport | sort -n | uniq` (open ports on the internal host)
+- **Useful filters / queries:** Tshark command `tshark -r traffic.pcapng -Y "ip.src == 10.10.86.[REDACTED] && tcp.flags.syn==1 && tcp.flags.ack==1" -T fields -e tcp.srcport | sort -n | uniq`. Wireshark commands `ip.src == 10.13.44.[REDACTED]`, `pop`, `smtp`, and `tcp.stream eq 1205`.
 - **Screenshots:** 
   - [Frame 2962 HTTP request](Image_01.png)
   - [tshark SYN-ACK port list](Image_02.png)
