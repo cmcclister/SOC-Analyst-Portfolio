@@ -14,7 +14,7 @@
 
 **Evidence:** `traffic.pcapng` — approximately 4.1 MB. The supplied 32-character MD5 hash is `0d0027855661b4eb8a9d3c52eec370c7`; its algorithm and whether it was independently calculated are not specified.
 
-**Tools:** Wireshark, `tshark`, and LibreOffice Basic.
+**Tools:** Wireshark, tshark, and LibreOffice Basic.
 
 **Scope:** This analysis is limited to the single PCAP provided in the TryHackMe room. It cannot independently confirm what ran on an endpoint or whether activity succeeded beyond what is visible in network traffic.
 
