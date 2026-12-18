@@ -154,7 +154,7 @@ These are **lab indicators**, not verified threat intelligence. Each should be v
 - **Evidence against / alternatives:** The capture does not show whether the recipient opened the attachment, whether the macro executed, whether the HTTP response delivered the file, or whether the file ran. The POP3 activity could be unrelated or lab-generated.
 - **Unknowns:** Whether the victim opened the attachment, whether the macro ran, how the SMTP credentials were obtained, and what `client.exe` did after execution. The PCAP does not contain endpoint logs.
 - **Confidence:** Medium that the captured sequence is suspicious; low that the full endpoint attack chain succeeded, because the PCAP cannot establish execution.
-- 
+ 
 ---
 
 ## MITRE ATT&CK mapping
