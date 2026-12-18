@@ -110,7 +110,7 @@ The message contains a spreadsheet attachment. I extracted the base64 attachment
 |---|---|---|---|
 | `10.13.44.[REDACTED]:random → 10.10.86.[REDACTED]:25` (SMTP) | Authenticated session followed by delivery of a macro-enabled attachment | Frames 1912 to 2921, `AUTH LOGIN` success, `sheet.ods` payload | A legitimate internal user sending a file from an outside location |
 | `10.13.44.[REDACTED]:random → 10.10.86.[REDACTED]:110` (POP3) | Many failed logins in a short period | 210 frames, all rejected | A user mistyping passwords (unlikely at this volume) |
-| `10.10.86.[REDACTED]:random → 10.13.44.[REDACTED]:80` (HTTP) | Executable downloaded from an external host to an internal host | Frame 2962, `GET /client.exe` with curl | An approved software installer. The file name and the macro make this unlikely. |
+| `10.10.86.[REDACTED]:random → 10.13.44.[REDACTED]:80` (HTTP) | Executable downloaded from an external host to an internal host | Frame 2962, `GET /client.exe` with `curl` | An approved software installer. The file name and the macro make this unlikely. |
 
 "Suspicious" is used here as a triage label. The PCAP supports the sequence but does not prove that the file was executed.
 
