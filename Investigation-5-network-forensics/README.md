@@ -43,7 +43,7 @@ These observations support a suspicious email-and-download sequence. The PCAP al
 |---|---|---|---|---|
 | `10.13.44.[REDACTED]` | `10.10.86.[REDACTED]` | Lab host to internal host | 4,312 packets reported | Sent the SMTP `EHLO`, POP3 `PASS` attempts, and SMTP `DATA`. |
 | `10.10.86.[REDACTED]` | `10.13.44.[REDACTED]` | Internal host to lab host | Frame 2962; HTTP | Internal host requests `/client.exe`. |
-| `10.13.44.[REDACTED]` | `10.10.86.[REDACTED]` | Lab host to internal host | Frames 2670–2720 shown; POP3 | Numerous failed authentication attempts are reported. |
+| `10.13.44.[REDACTED]` | `10.10.86.[REDACTED]` | Lab host to internal host | 210 frames; POP3 | Numerous failed authentication attempts are reported. |
 | `10.10.86.[REDACTED]` | `10.13.44.[REDACTED]` | Internal host to lab host | SMTP frames 1912, 2882, 2909, 2921 | SMTP service greeting and an email with an attachment are visible. |
 
 A tshark query filtering for SYN-ACK responses from `10.10.86.[REDACTED]` returned ports 25, 110, 135, 139, 143, 445, 587, and 5985. This indicates which ports were open on the internal host. It does not, by itself, show which host initiated the probing.
