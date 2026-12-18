@@ -95,7 +95,7 @@ The internal host requested an executable from the external host using `curl`. T
 
 | Time (UTC) | Evidence | Observation |
 |---|---|---|
-| 02:04:59 | Frame 1912 | Server banner `220 pressed.thm ESMTP`. The 220 code means the service is ready. `ESMTP` indicates extended SMTP features. |
+| 02:04:59 | Frame 1912 | Server banner `220 pressed.[REDACTED] ESMTP`. The 220 code means the service is ready. `ESMTP` indicates extended SMTP features. |
 | 02:06:10 | Frame 2882 | Another SMTP greeting is reported. |
 | 02:06:12 | Frame 2909 | `DATA` fragment. The email is from `hazel` to `smokey` with the subject "Re: Urgent!" and a `sheet.ods` attachment in base64. |
 | 02:06:12 | Frame 2921 | Reassembled DATA containing the attachment. |
