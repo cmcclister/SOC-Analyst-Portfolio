@@ -199,7 +199,7 @@ For a real environment, coordinate any response with the incident-response proce
 
 - **Analysis skills practiced:** Identifying suspicious hosts and network patterns, analyzing traffic per service in chronological order, filtering service-specific traffic (SMTP, POP3, HTTP, DNS), extracting and safely reviewing an attachment, building a timeline, and correlating artifacts to reconstruct the attack chain.
 - **What went well:** The investigation records relevant frame numbers and links the attachment inspection to a later HTTP request.
-- **What I would improve:** Recheck source/destination direction, frame ranges, authentication responses, complete HTTP transfer details, and timestamp consistency directly against the PCAP. Record the exact commands or Wireshark filters used.
+- **What I would improve:** Recheck source/destination direction, frame ranges, authentication responses, complete HTTP transfer details, and timestamp consistency directly against the PCAP.
 - **Follow-up practice:** SIEM triage and a Splunk investigation using appropriately sanitized lab data.
 
 ---
