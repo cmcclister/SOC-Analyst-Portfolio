@@ -206,7 +206,7 @@ For a real environment, coordinate any response with the incident-response proce
 
 ## Appendix: reproducibility and evidence notes
 
-- **PCAP hash:** `0d0027855661b4eb8a9d3c52eec370c7`.
+- **PCAP file:** `traffic.pcapng`
 - **Reported file size:** Approximately 4.1 MB
 - **Reported hash:** `0d0027855661b4eb8a9d3c52eec370c7` — MD5 algorithm.
 - **Useful filters:**
