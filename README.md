@@ -8,7 +8,7 @@ Entry-level SOC Analyst transitioning from a software development and project ma
 
 Familiar with networking fundamentals (TCP/IP, HTTP/HTTPS, DNS), incident response workflows, and basic threat detection concepts. Exposure to SIEM monitoring, alert triage, and IOC analysis through hands-on practice and operational troubleshooting.
 
-Actively focused on building blue-team skills in log analysis, incident investigation, and security monitoring, with the goal of contributing to a SOC environment through accurate analysis, escalation, and continuous learning.
+Actively focused on building blue-team skills in log analysis, incident investigation, and security monitoring, with the goal of contributing to an SOC environment through accurate analysis, escalation, and continuous learning.
 
 ## My IT background
 
