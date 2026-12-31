@@ -88,7 +88,7 @@ Networking & security analysis:
 
 - GitHub
 - Linux (Kali, Ubuntu)
-- MITRE ATT&CK
+- MITRE ATT&CK framework
 - Nmap
 - NIST Cybersecurity Framework
 - OSINT
