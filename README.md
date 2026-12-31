@@ -39,6 +39,7 @@ Over fifteen years in Web Development. Skills and tools used include:
 - Mac, Linux, and PC environments
 - Maven
 - Modernizr
+- MongoDB
 - MS Visual Studio and Adobe CRX IDEs (including CRXDE)
 - MSSQL & MySQL
 - Node
