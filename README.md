@@ -121,6 +121,6 @@ Deepening my knowledge in:
 
 ## Connect
 
-- Email(mailto:cmcclister@protonmail.com)
-- GitHub(https://github.com/cmcclister/)
-- LinkedIn(https://www.linkedin.com/in/christopher-mcclister/)
+- [Email](mailto:cmcclister@protonmail.com)
+- [GitHub](https://github.com/cmcclister/)
+- [LinkedIn](https://www.linkedin.com/in/christopher-mcclister/)
