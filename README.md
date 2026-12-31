@@ -14,7 +14,7 @@ Actively focused on building blue-team skills in log analysis, incident investig
 
 Nearly ten years in Program/Project Management. Skills and tools used include:
 - Administration of public-sector CMS platforms (Accela, CivicPlus, GovQA)
-- Development using CSS, Express, HTML, JavaScript, JSON, Markdown, MSSQL, Node, PowerShell Scripts, React and YAML
+- Development using CSS, Express, HTML, JavaScript, JSON, Markdown, MSSQL, Node, PowerShell Scripts, React and YAML.
 - Microsoft Tools: Azure DevOps, Excel, Learn Portal (Microsoft Open Publishing System), Microsoft Forms and Power Automate, Microsoft Report Builder, Microsoft SQL Server Management Studio, OneDrive, Outlook, PowerBI, PowerPoint, SharePoint, Teams, Visual Studio Code, Word and other Office/365 programs and tools.
 
 Over fifteen years in Web Development. Skills and tools used include:
