@@ -118,3 +118,9 @@ Deepening my knowledge in:
 - SOC Operations
 - Threat Detection
 - Windows / Active Directory Security
+
+## Connect
+
+- Email(mailto:cmcclister@protonmail.com)
+- GitHub(https://github.com/cmcclister/)
+- LinkedIn(https://www.linkedin.com/in/christopher-mcclister/)
