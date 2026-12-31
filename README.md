@@ -53,7 +53,7 @@ Over fifteen years in Web Development. Skills and tools used include:
 - Sublime Text 2 and other code editors
 - XML
 
-## Certifications & Practical Learning
+## Certifications & practical learning
 
 - CompTIA Security+ Certication
 - CyberDefenders (hands-on labs)
